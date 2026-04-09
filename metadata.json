@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Informasi Desa (SID)",
+  "description": "Platform informasi desa terpadu untuk publikasi berita, pengumuman, dan profil desa dengan panel admin untuk pengelolaan konten.",
+  "requestFramePermissions": []
+}
